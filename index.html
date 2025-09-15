@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Web Page</title>
+  <link rel="stylesheet" href="styles.css"> <!-- correct file path -->
+</head>
+<body>
+  <h1>Welcome to My Interactive Page</h1>
+
+  <!-- Section 1: Buttons -->
+  <section id="buttonsSection">
+    <h2>Button Events</h2>
+    <button onclick="alert('Inline button clicked!')">Inline Button</button>
+    <button id="myButton">JS Button</button>
+    <button id="thirdButton">Change Text</button>
+    <p id="output">Waiting for interaction...</p>
+  </section>
+
+  <!-- Section 2: Input -->
+  <section id="inputSection">
+    <h2>Input Events</h2>
+    <input type="text" id="inputBox" placeholder="Type something...">
+    <p id="typedText">Your text will appear here...</p>
+    <p id="hoverText" onmouseover="this.style.color='red'" onmouseout="this.style.color='black'">
+      Hover over this text!
+    </p>
+  </section>
+
+  <!-- Section 3: Form with Custom Validation -->
+  <section id="formSection">
+    <h2>Sign Up Form</h2>
+    <form id="signupForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name"><br><br>
+
+      <label for="email">Email:</label>
+      <input type="text" id="email"><br><br>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password"><br><br>
+
+      <button type="submit">Submit</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <script src="js/script.js"></script> <!-- correct path -->
+</body>
+</html>
